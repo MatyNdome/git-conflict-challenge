@@ -1,1 +1,1 @@
-# git-conflict-challenge
+Texte modifié sur le site GitHub
